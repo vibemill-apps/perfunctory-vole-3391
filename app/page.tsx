@@ -13,7 +13,7 @@ export default function Home() {
     switch (block.type) {
       case "paragraph":
         return (
-          <p key={index} className="text-gray-800 leading-relaxed mb-4">
+          <p key={index} className="text-gray-900 leading-relaxed mb-4">
             {block.content}
           </p>
         );
